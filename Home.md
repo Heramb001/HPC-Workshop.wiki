@@ -35,9 +35,10 @@ Let’s try a few simple exercises.
 
 **For solution check simpleExcersice.py**
 
-
- 
-
 **Exercise 2**
 
 * Clustering 
+* Used Kmeans Clustering to cluster 5000 datapoints.
+* no Plotting done in the code.
+
+**For solution check clustering.py**
